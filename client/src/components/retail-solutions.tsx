@@ -38,7 +38,7 @@ export default function RetailSolutions() {
     <section className="py-16 bg-muted" id="retail-solutions" data-testid="retail-solutions">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="text-center mb-12">
-          <h2 className="text-3xl font-bold text-foreground mb-4" data-testid="retail-solutions-title">
+          <h2 className="text-3xl font-bold premium-text mb-4" data-testid="retail-solutions-title">
             Retail Solutions for DME Partners
           </h2>
           <p className="text-muted-foreground text-lg" data-testid="retail-solutions-description">
@@ -50,7 +50,7 @@ export default function RetailSolutions() {
           {solutions?.map((solution) => (
             <Card 
               key={solution.id} 
-              className="card-hover bg-card border border-border p-8 text-center"
+              className="luxury-card p-8 text-center"
               data-testid={`solution-card-${solution.id}`}
             >
               <CardContent className="p-0">
@@ -64,7 +64,7 @@ export default function RetailSolutions() {
                   {solution.description}
                 </p>
                 <Button 
-                  className="px-6 py-3"
+                  className="luxury-button px-6 py-3"
                   data-testid={`button-solution-${solution.id}`}
                 >
                   {solution.ctaText}
@@ -76,7 +76,7 @@ export default function RetailSolutions() {
         
         <div className="text-center mt-12">
           <Button 
-            className="bg-accent text-accent-foreground px-10 py-4 text-lg font-semibold hover:bg-accent/90"
+            className="accent-luxury-button px-10 py-4 text-lg"
             data-testid="button-consultation"
           >
             Request a Store Design Consultation

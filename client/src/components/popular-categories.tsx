@@ -33,10 +33,10 @@ export default function PopularCategories() {
   }
 
   return (
-    <section className="py-16 bg-white" id="categories" data-testid="popular-categories">
+    <section className="py-16 premium-section" id="categories" data-testid="popular-categories">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="text-center mb-12">
-          <h2 className="text-3xl font-bold text-foreground mb-4" data-testid="categories-title">
+          <h2 className="text-3xl font-bold premium-text mb-4" data-testid="categories-title">
             Shop by Category
           </h2>
           <p className="text-muted-foreground text-lg" data-testid="categories-description">
@@ -48,7 +48,7 @@ export default function PopularCategories() {
           {categories?.map((category) => (
             <Card 
               key={category.id} 
-              className="card-hover bg-card border border-border p-6 text-center cursor-pointer"
+              className="luxury-card p-6 text-center cursor-pointer"
               data-testid={`category-card-${category.slug}`}
             >
               <CardContent className="p-0">

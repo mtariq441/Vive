@@ -39,7 +39,7 @@ export default function NewProducts() {
     <section className="py-16 bg-muted" data-testid="new-products">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="text-center mb-12">
-          <h2 className="text-3xl font-bold text-foreground mb-4" data-testid="new-products-title">
+          <h2 className="text-3xl font-bold premium-text mb-4" data-testid="new-products-title">
             What's New
           </h2>
           <p className="text-muted-foreground text-lg" data-testid="new-products-description">
@@ -51,7 +51,7 @@ export default function NewProducts() {
           {/* Featured New Product */}
           {featuredProduct && (
             <div className="lg:col-span-2">
-              <Card className="card-hover bg-card border border-border overflow-hidden" data-testid={`featured-product-${featuredProduct.id}`}>
+              <Card className="luxury-card overflow-hidden" data-testid={`featured-product-${featuredProduct.id}`}>
                 <img 
                   src={featuredProduct.imageUrl || "https://images.unsplash.com/photo-1559757148-5c350d0d3c56?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&h=600"} 
                   alt={featuredProduct.name} 
@@ -74,7 +74,7 @@ export default function NewProducts() {
                     </span>
                     <Button 
                       size="lg" 
-                      className="px-6 py-3"
+                      className="luxury-button px-6 py-3"
                       data-testid={`button-learn-more-${featuredProduct.id}`}
                     >
                       Learn More
@@ -90,7 +90,7 @@ export default function NewProducts() {
             {otherNewProducts?.map((product) => (
               <Card 
                 key={product.id} 
-                className="card-hover bg-card border border-border overflow-hidden"
+                className="luxury-card overflow-hidden"
                 data-testid={`new-product-card-${product.id}`}
               >
                 <img 
@@ -117,9 +117,8 @@ export default function NewProducts() {
         
         <div className="text-center mt-8">
           <Button 
-            variant="outline" 
             size="lg" 
-            className="px-8 py-3 font-semibold"
+            className="accent-luxury-button px-8 py-3"
             data-testid="button-view-all-new"
           >
             View All New Products

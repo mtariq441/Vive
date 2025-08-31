@@ -14,7 +14,7 @@ export default function FeaturedSales() {
               Up to 30% Off Select DME Products. Limited time offer on essential medical equipment.
             </p>
             <Button 
-              className="bg-white text-accent px-8 py-4 text-lg font-semibold hover:bg-gray-50"
+              className="luxury-button px-8 py-4 text-lg"
               data-testid="button-shop-sale"
             >
               Shop the Sale
@@ -24,7 +24,7 @@ export default function FeaturedSales() {
             <img 
               src={salesImage} 
               alt="Fall sales promotion featuring premium medical equipment with seasonal discounts" 
-              className="rounded-xl w-full h-auto shadow-lg"
+              className="rounded-xl premium-shadow floating-animation w-full h-auto"
               data-testid="sales-image"
             />
           </div>

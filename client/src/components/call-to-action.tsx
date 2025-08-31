@@ -11,7 +11,7 @@ export default function CallToAction() {
           Join thousands of DME partners who trust Vive Health for their medical equipment needs.
         </p>
         <Button 
-          className="bg-white text-primary px-10 py-4 text-lg font-semibold hover:bg-gray-50"
+          className="luxury-button px-10 py-4 text-lg"
           data-testid="button-start-shopping"
         >
           Start Shopping Today

@@ -8,7 +8,7 @@ export default function WarehouseDeals() {
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="grid lg:grid-cols-2 gap-12 items-center">
           <div>
-            <h2 className="text-3xl font-bold text-foreground mb-4" data-testid="warehouse-title">
+            <h2 className="text-3xl font-bold premium-text mb-4" data-testid="warehouse-title">
               Warehouse Specials
             </h2>
             <p className="text-muted-foreground text-lg mb-6" data-testid="warehouse-description">
@@ -29,7 +29,7 @@ export default function WarehouseDeals() {
               </li>
             </ul>
             <Button 
-              className="bg-accent text-accent-foreground px-8 py-4 text-lg font-semibold hover:bg-accent/90"
+              className="accent-luxury-button px-8 py-4 text-lg"
               data-testid="button-shop-warehouse"
             >
               Shop Warehouse Deals
@@ -39,7 +39,7 @@ export default function WarehouseDeals() {
             <img 
               src={warehouseImage} 
               alt="Professional medical equipment warehouse and distribution center with organized storage systems" 
-              className="rounded-xl shadow-xl w-full h-auto"
+              className="rounded-xl premium-shadow floating-animation w-full h-auto"
               data-testid="warehouse-image"
             />
           </div>

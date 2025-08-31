@@ -35,10 +35,10 @@ export default function PopularResources() {
   }
 
   return (
-    <section className="py-16 bg-white" id="resources" data-testid="popular-resources">
+    <section className="py-16 premium-section" id="resources" data-testid="popular-resources">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="text-center mb-12">
-          <h2 className="text-3xl font-bold text-foreground mb-4" data-testid="resources-title">
+          <h2 className="text-3xl font-bold premium-text mb-4" data-testid="resources-title">
             Resources for DME Partners
           </h2>
           <p className="text-muted-foreground text-lg" data-testid="resources-description">
@@ -50,7 +50,7 @@ export default function PopularResources() {
           {resources?.map((resource) => (
             <Card 
               key={resource.id} 
-              className="card-hover bg-card border border-border p-6 text-center"
+              className="luxury-card p-6 text-center"
               data-testid={`resource-card-${resource.id}`}
             >
               <CardContent className="p-0">
@@ -78,7 +78,7 @@ export default function PopularResources() {
         <div className="text-center mt-8">
           <Button 
             size="lg" 
-            className="px-8 py-3 font-semibold"
+            className="luxury-button px-8 py-3"
             data-testid="button-browse-all-resources"
           >
             Browse All Resources

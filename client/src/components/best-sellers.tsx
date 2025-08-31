@@ -38,10 +38,10 @@ export default function BestSellers() {
   }
 
   return (
-    <section className="py-16 bg-white" data-testid="best-sellers">
+    <section className="py-16 premium-section" data-testid="best-sellers">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="text-center mb-12">
-          <h2 className="text-3xl font-bold text-foreground mb-4" data-testid="best-sellers-title">
+          <h2 className="text-3xl font-bold premium-text mb-4" data-testid="best-sellers-title">
             Customer Favorites
           </h2>
           <p className="text-muted-foreground text-lg" data-testid="best-sellers-description">
@@ -53,7 +53,7 @@ export default function BestSellers() {
           {products?.map((product) => (
             <Card 
               key={product.id} 
-              className="card-hover bg-card border border-border overflow-hidden"
+              className="luxury-card overflow-hidden"
               data-testid={`product-card-${product.id}`}
             >
               <img 
@@ -75,7 +75,7 @@ export default function BestSellers() {
                   </span>
                   <Button 
                     size="sm" 
-                    className="hover:bg-primary/90"
+                    className="luxury-button text-sm px-4 py-2"
                     data-testid={`button-add-to-cart-${product.id}`}
                   >
                     Add to Cart
