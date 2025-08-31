@@ -1,0 +1,126 @@
+Vive Health – B2B Homepage Wireframe Guide
+1. Header / Navigation (Sticky)
+
+Left: Vive Health logo.
+
+Center: Navigation links (Popular Categories, Sales, Resources, Retail Solutions, Contact).
+
+Right:
+
+Search bar (important for quick product lookup).
+
+User account/login.
+
+Cart/Orders.
+
+2. Hero Section (Above the Fold)
+
+Background: Bright, clean visuals (light theme).
+
+Headline: “Your Trusted Partner in DME Medical Supply Solutions.”
+
+Supporting Text: Short sentence highlighting reliability, product range, and partner focus.
+
+Primary CTA: Shop Popular Categories (button).
+
+Secondary CTA: Explore Warehouse Deals.
+
+3. Popular Categories (Grid)
+
+Title: “Shop by Category”.
+
+Grid of 4–6 categories (with icons or product images).
+
+Example: Mobility, Daily Living Aids, Bathroom Safety, Orthopedics, Respiratory Care, Wellness.
+
+Each links directly to category pages.
+
+4. Featured Sales (Promotional Banner/Carousel)
+
+Large banner or rotating carousel with current sales & seasonal promotions.
+
+Example: “Fall Savings – Up to 30% Off Select DME Products.”
+
+CTA: Shop the Sale.
+
+5. Best Sellers (Product Grid)
+
+Title: “Customer Favorites”.
+
+Grid layout: 4–8 top-selling products.
+
+Each card: Product image, title, price, and quick “Add to Cart” option.
+
+6. New Products (Spotlight Section)
+
+Title: “What’s New”.
+
+Showcase 3–4 newly launched products.
+
+CTA: View All New Products.
+
+7. Popular Resources (Content Section)
+
+Title: “Resources for DME Partners”.
+
+Layout: Cards or icons for resource types (Guides, Training Materials, Marketing Assets, Compliance Info).
+
+CTA: Browse Resources.
+
+8. Warehouse Deals & Clearance
+
+Title: “Warehouse Specials”.
+
+Highlight discounted, bulk, or clearance inventory.
+
+CTA: Shop Warehouse Deals.
+
+9. Vive Loves DME (Brand Connection Section)
+
+Visual with heart + message:
+“Vive Health is committed to supporting DME businesses. We care about your success in the industry.”
+
+CTA: Learn More About Our Commitment.
+
+10. Retail Solutions (Services Section)
+
+Title: “Retail Solutions for DME Partners”.
+
+Showcase value-added services: Store Design, Marketing Support, Custom Packaging.
+
+CTA: Request a Store Design Consultation.
+
+11. Additional Sales-First Features (Optional)
+
+Seasonal themes or rotating product collections.
+
+Example: “Winter Safety Essentials” / “Summer Mobility Aids.”
+
+12. Call-to-Action (Mid-Page)
+
+Bold banner with CTA:
+“Ready to grow your DME business with Vive Health?”
+
+Button: Start Shopping Today.
+
+13. Footer
+
+Quick Links: Popular Categories, Sales, Resources, Contact.
+
+Contact Info: Phone, Email, Address.
+
+Newsletter Signup: “Stay updated with our latest offers.”
+
+Social Icons: LinkedIn, Facebook.
+
+Legal: Privacy Policy, Terms, etc.
+
+Key Design Notes for Designer
+
+Tone: Clean, bright, modern (avoid dark theme).
+
+Style: Product-first, seasonal flexibility, clear grid-based layouts.
+
+CTAs: Every section should guide the user to shop, explore, or request a service.
+
+Inspiration: Target.com → Product-first, category-based, seasonal flexibility.
