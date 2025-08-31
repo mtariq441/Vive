@@ -2,6 +2,7 @@ import { useQuery } from "@tanstack/react-query";
 import { Card, CardContent } from "@/components/ui/card";
 import { Button } from "@/components/ui/button";
 import { Skeleton } from "@/components/ui/skeleton";
+import { getProductImage } from "@/lib/productImages";
 import type { Product } from "@shared/schema";
 
 export default function BestSellers() {
@@ -57,7 +58,7 @@ export default function BestSellers() {
               data-testid={`product-card-${product.id}`}
             >
               <img 
-                src={product.imageUrl || "https://images.unsplash.com/photo-1559757148-5c350d0d3c56?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&h=300"} 
+                src={getProductImage(product.imageUrl || "")} 
                 alt={product.name} 
                 className="w-full h-48 object-cover"
                 data-testid={`product-image-${product.id}`}

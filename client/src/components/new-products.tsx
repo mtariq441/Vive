@@ -3,6 +3,7 @@ import { Card, CardContent } from "@/components/ui/card";
 import { Button } from "@/components/ui/button";
 import { Badge } from "@/components/ui/badge";
 import { Skeleton } from "@/components/ui/skeleton";
+import { getProductImage } from "@/lib/productImages";
 import type { Product } from "@shared/schema";
 
 export default function NewProducts() {
@@ -53,7 +54,7 @@ export default function NewProducts() {
             <div className="lg:col-span-2">
               <Card className="luxury-card overflow-hidden" data-testid={`featured-product-${featuredProduct.id}`}>
                 <img 
-                  src={featuredProduct.imageUrl || "https://images.unsplash.com/photo-1559757148-5c350d0d3c56?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&h=600"} 
+                  src={getProductImage(featuredProduct.imageUrl || "")} 
                   alt={featuredProduct.name} 
                   className="w-full h-64 object-cover"
                   data-testid={`featured-product-image-${featuredProduct.id}`}
@@ -94,7 +95,7 @@ export default function NewProducts() {
                 data-testid={`new-product-card-${product.id}`}
               >
                 <img 
-                  src={product.imageUrl || "https://images.unsplash.com/photo-1559757148-5c350d0d3c56?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&h=200"} 
+                  src={getProductImage(product.imageUrl || "")} 
                   alt={product.name} 
                   className="w-full h-32 object-cover"
                   data-testid={`new-product-image-${product.id}`}
