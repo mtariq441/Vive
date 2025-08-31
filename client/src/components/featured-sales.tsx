@@ -1,8 +1,9 @@
 import { Button } from "@/components/ui/button";
+import salesImage from "@assets/generated_images/Fall_sales_medical_equipment_promotion_ab3113aa.png";
 
 export default function FeaturedSales() {
   return (
-    <section className="py-16 bg-accent" id="sales" data-testid="featured-sales">
+    <section className="py-16 accent-gradient" id="sales" data-testid="featured-sales">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="grid lg:grid-cols-2 gap-8 items-center">
           <div>
@@ -21,9 +22,9 @@ export default function FeaturedSales() {
           </div>
           <div className="relative">
             <img 
-              src="https://images.unsplash.com/photo-1576671081837-49000212a370?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&h=500" 
-              alt="Medical equipment warehouse with organized storage" 
-              className="rounded-xl w-full h-auto"
+              src={salesImage} 
+              alt="Fall sales promotion featuring premium medical equipment with seasonal discounts" 
+              className="rounded-xl w-full h-auto shadow-lg"
               data-testid="sales-image"
             />
           </div>

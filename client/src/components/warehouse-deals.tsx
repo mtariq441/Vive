@@ -1,5 +1,6 @@
 import { Button } from "@/components/ui/button";
 import { CheckCircle } from "lucide-react";
+import warehouseImage from "@assets/generated_images/Professional_medical_equipment_warehouse_3fa4e28c.png";
 
 export default function WarehouseDeals() {
   return (
@@ -36,8 +37,8 @@ export default function WarehouseDeals() {
           </div>
           <div className="relative">
             <img 
-              src="https://images.unsplash.com/photo-1553413077-190dd305871c?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&h=600" 
-              alt="Modern warehouse facility with organized medical equipment storage" 
+              src={warehouseImage} 
+              alt="Professional medical equipment warehouse and distribution center with organized storage systems" 
               className="rounded-xl shadow-xl w-full h-auto"
               data-testid="warehouse-image"
             />

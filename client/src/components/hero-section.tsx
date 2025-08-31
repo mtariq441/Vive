@@ -1,4 +1,5 @@
 import { Button } from "@/components/ui/button";
+import heroImage from "@assets/generated_images/Premium_medical_equipment_showroom_55c65fb2.png";
 
 export default function HeroSection() {
   return (
@@ -32,9 +33,9 @@ export default function HeroSection() {
           </div>
           <div className="relative">
             <img 
-              src="https://images.unsplash.com/photo-1559757148-5c350d0d3c56?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&h=600" 
-              alt="Healthcare professional with medical equipment" 
-              className="rounded-xl shadow-2xl w-full h-auto"
+              src={heroImage} 
+              alt="Premium medical equipment showroom with professional healthcare setting" 
+              className="rounded-xl premium-shadow w-full h-auto"
               data-testid="hero-image"
             />
           </div>
