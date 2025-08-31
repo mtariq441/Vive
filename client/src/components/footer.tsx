@@ -1,8 +1,9 @@
 import { useState } from "react";
 import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
-import { Heart, Phone, Mail, ArrowRight } from "lucide-react";
+import { Phone, Mail, ArrowRight } from "lucide-react";
 import { useToast } from "@/hooks/use-toast";
+import viveHealthLogo from "@assets/VIVE Logo-02_1756643498925.png";
 
 export default function Footer() {
   const [email, setEmail] = useState("");
@@ -51,9 +52,13 @@ export default function Footer() {
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8 mb-12">
           {/* Company Info */}
           <div data-testid="footer-company">
-            <div className="text-2xl font-bold mb-4 flex items-center">
-              <Heart className="mr-2 h-6 w-6 fill-current" />
-              Vive Health
+            <div className="mb-4">
+              <img 
+                src={viveHealthLogo} 
+                alt="Vive Health Logo" 
+                className="h-12 w-auto"
+                data-testid="footer-vive-health-logo"
+              />
             </div>
             <p className="text-gray-300 mb-4" data-testid="footer-company-description">
               Your trusted partner in DME medical supply solutions, supporting healthcare providers across the nation.

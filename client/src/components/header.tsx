@@ -2,7 +2,8 @@ import { useState } from "react";
 import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
 import { Sheet, SheetContent, SheetTrigger } from "@/components/ui/sheet";
-import { Search, User, ShoppingCart, Menu, Heart } from "lucide-react";
+import { Search, User, ShoppingCart, Menu } from "lucide-react";
+import viveHealthLogo from "@assets/VIVE Logo-02_1756643498925.png";
 
 export default function Header() {
   const [searchQuery, setSearchQuery] = useState("");
@@ -13,10 +14,12 @@ export default function Header() {
         <div className="flex items-center justify-between h-16">
           {/* Logo */}
           <div className="flex-shrink-0 flex items-center" data-testid="logo-container">
-            <div className="text-2xl font-bold text-primary flex items-center">
-              <Heart className="mr-2 h-6 w-6 fill-current" />
-              Vive Health
-            </div>
+            <img 
+              src={viveHealthLogo} 
+              alt="Vive Health Logo" 
+              className="h-10 w-auto"
+              data-testid="vive-health-logo"
+            />
           </div>
           
           {/* Desktop Navigation */}
